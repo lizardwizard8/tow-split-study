@@ -1,12 +1,9 @@
 # Does random splitting overstate take-off weight prediction accuracy?
 
-Code for the AIE683 (Machine Learning, Hacettepe University) term project of
-Doğukan Günal. The study re-evaluates take-off weight (TOW) prediction on the
-EUROCONTROL PRC 2024 Data Challenge dataset under four validation schemes:
 
 | Code | Scheme | What the test fold contains |
 |---|---|---|
-| R  | random 5-fold (like the challenge) | flights from the same airlines, routes and days as training |
+| R  | random 5-fold  | flights from the same airlines, routes and days as training |
 | AL | GroupKFold by airline | airlines never seen in training |
 | RT | GroupKFold by route (unordered airport pair) | routes never seen in training |
 | T  | temporal hold-out | October to December, trained on January to September |
@@ -31,9 +28,7 @@ uv run python analyze.py                 # tables, tests and figure -> results/
 uv run mlflow ui --backend-store-uri sqlite:///mlflow.db   # browse the runs
 ```
 
-The full run takes about 25 minutes on a 2-core laptop CPU. Every fit uses
-seed 42. All preprocessing (encoders, imputers, splines, scalers) is inside a
-scikit-learn `Pipeline` and is fitted on the training fold only.
+
 
 ## Files
 
