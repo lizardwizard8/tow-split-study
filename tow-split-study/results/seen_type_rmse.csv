@@ -1,7 +1,0 @@
-model,scheme,rmse_seen_types,n_unseen_type_flights
-lightgbm,AL,12415.473651929087,10829
-lightgbm,RT,5845.50759873385,4
-lightgbm,T,4012.024529554854,0
-random_forest,AL,10489.56177095695,10829
-random_forest,RT,5682.781782455041,4
-random_forest,T,4072.5971149171082,0
